@@ -3,7 +3,7 @@ to offload the compression and decompression requests to the Intel Chipset Serie
 
 HOMEPAGE = "https://github.com/intel/QATzip"
 
-LICENSE = "BSD-3-Clause & GPL-2.0-only"
+LICENSE = "BSD-3-Clause AND GPL-2.0-only"
 LIC_FILES_CHKSUM = "\
                    file://LICENSE;md5=861458cf9e58e46e3ba1978f81134df4 \
                    file://config_file/LICENSE.GPL;md5=751419260aa954499f7abaabaa882bbe \

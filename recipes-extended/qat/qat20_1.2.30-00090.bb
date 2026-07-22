@@ -1,7 +1,7 @@
 include qat.inc
 
 #Dual BSD and GPLv2 License
-LICENSE = "BSD-3-Clause & GPL-2.0-only & Apache-2.0"
+LICENSE = "Apache-2.0 AND BSD-3-Clause AND GPL-2.0-only"
 LIC_FILES_CHKSUM = "\
                     file://LICENSE.GPL;md5=751419260aa954499f7abaabaa882bbe \
                     file://LICENSE.BSD;md5=7e3723742f05cc28b730c136742b3b80 \
